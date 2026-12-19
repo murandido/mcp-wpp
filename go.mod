@@ -12,7 +12,7 @@ require (
 	go.mau.fi/whatsmeow v0.0.0-20261031222104-5d4657a5c29e
 	golang.org/x/image v0.48.0
 	golang.org/x/sys v0.50.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	google.golang.org/protobuf v1.36.12
 )
 
